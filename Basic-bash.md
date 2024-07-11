@@ -5,7 +5,9 @@
 ## Environment variables
 Variables are defined using the syntax `myvar=value`.  
 Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line eg.
-```export lukas_home=/mnt/beegfs/shares/chavez_lab/expanse/```
+```
+export lukas_home=/mnt/beegfs/shares/chavez_lab/expanse/
+```
 to your ~/.bashrc. This will define the variable $lukas_home for every login session.
 Some variables are predefined for you and the system to use:  
 - `$HOME` aka `~` stores the path to `/home/myusername`.  
