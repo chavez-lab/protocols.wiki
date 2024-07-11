@@ -61,6 +61,10 @@ Delete a directory and all its contents:
 ```
 rm -r [directory]
 ```
+Grant members of Chavez lab permissions to read, write and edit a file or directory:
+```
+chmod -R ug+rwx [directory]
+```
 ### File transfer
 Download a file from an https url:
 ```
