@@ -13,9 +13,9 @@ or the *relative path*, which is the path relative to your *current working dire
 
 ### Important locations
 By convention, there are some files and directories that exist on every standard Linux installation.  
-`/bin/` contains executables available to every user.  
-`/home/myusername` is your *home directory*. Lots of files specific to the user live here. This is also a pretty good parent directory for all of your files, possibly organized in subdirectories.  
-`~/.bashrc` is a `bash` script which is run by default at the beginning of every interactive session. It often defines environment variables including `$PATH` (see below) and may call other related executables such as `~/.bash_profile`. **Edit your `.bashrc` file with care!**
+- `/bin/` contains executables available to every user.  
+- `/home/myusername` is your *home directory*. Lots of files specific to the user live here. This is also a pretty good parent directory for all of your files, possibly organized in subdirectories.  
+- `~/.bashrc` is a `bash` script which is run by default at the beginning of every interactive session. It often defines environment variables including `$PATH` (see below) and may call other related executables such as `~/.bash_profile`. **Edit your `.bashrc` file with care!**
 
 ## Environment variables
 Variables are defined in `bash` using the syntax `myvar=value`.  
