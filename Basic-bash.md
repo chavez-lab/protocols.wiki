@@ -4,12 +4,12 @@
 
 ## Environment variables
 Variables are defined using the syntax `myvar=value`.  
-Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line
-```export myvar=value```
-to your ~/.bashrc.  
+Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line eg.
+```export lukas_home=/mnt/beegfs/shares/chavez_lab/expanse/```
+to your ~/.bashrc. This will define the variable $lukas_home for every login session.
 Some variables are predefined for you and the system to use:  
-`$HOME` aka `~` stores the path to `/home/myusername`.  
-`$PATH` holds all the paths the system will search, in order, to find an executable. For example, when you type `ls` into the command line, the OS will search $PATH for an executable named `ls` and execute it.  
+- `$HOME` aka `~` stores the path to `/home/myusername`.  
+- `$PATH` holds all the paths the system will search, in order, to find an executable. For example, when you type `ls` into the command line, the OS will search $PATH for an executable named `ls` and execute it.  
 
 ## Useful one-liners
 These are some common commands I use when interacting with a Linux system through the command line. Note that you can usually print the help info for a given command `command`, including a guide to syntax, using `command`, `command -h`, `command --help` or a quick google search.
