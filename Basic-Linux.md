@@ -11,6 +11,12 @@ or the *relative path*, which is the path relative to your *current working dire
 ```
 .
 
+### Important locations
+By convention, there are some files and directories that exist on every standard Linux installation.  
+`/bin/` contains executables available to every user.  
+`/home/myusername` is your *home directory*. Lots of files specific to the user live here. This is also a pretty good parent directory for all of your files, possibly organized in subdirectories.  
+`~/.bashrc` is a `bash` script which is run by default at the beginning of every interactive session. It often defines environment variables including `$PATH` (see below) and may call other related executables such as `~/.bash_profile`. **Edit your `.bashrc` file with care!**
+
 ## Environment variables
 Variables are defined in `bash` using the syntax `myvar=value`.  
 Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line eg.
@@ -111,6 +117,19 @@ Search a file for instances of TEXT:
 ```
 grep "TEXT" myfile.txt
 ``` 
+### Compression/decompression
+Compress a tar.gz file:
+```
+tar -cvzf myarchive.tar.gz [files]
+```
+Decompress a tar.gz file:
+```
+tar -xvzf myarchive.tar.gz
+```
+Read the first lines of a compressed file:
+```
+zcat myfile.txt.gz | head
+```
 
 ## Footnotes
 [^1]: Mac OS is based on Linux and uses a closely-related language called zsh. In practice, there are very few differences besides substituting "zsh" anywhere you would use "bash".  
