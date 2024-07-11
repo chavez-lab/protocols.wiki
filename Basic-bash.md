@@ -111,5 +111,5 @@ Search a file for instances of TEXT:
 grep "TEXT" myfile.txt
 ``` 
 ## Footnotes
-[^1]: Mac OS is based on Linux and uses a closely-related language called zsh. In practice, there are very few differences besides substituting "zsh" anywhere you would use "bash".
+[^1]: Mac OS is based on Linux and uses a closely-related language called zsh. In practice, there are very few differences besides substituting "zsh" anywhere you would use "bash".  
 [^2]: `nano` and `vim` are two common text editors included with a Linux installation. `nano` has minimal features but a gentle learning curve; `vim` can do everything in very few keystrokes but has a steep learning curve. I prefer `nano` but most programmers prefer `vim`.
