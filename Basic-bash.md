@@ -1,4 +1,15 @@
-`bash` is the programming language used to interact with a Linux-based operating system. 
+`bash` is the programming language used to interact with a Linux-based operating system.[^1] 
+
+## Filesystem
+You are probably already familiar with the *tree* system of files and directories (folders) used to organize the contents of the filesystem. Each entity (file or directory) has exactly 1 "parent" directory. A directory may also contain 0 or more "child" entities. This architecture means that every entity is uniquely identified by its *path*, the chain of parent directories all the way up to the *root*. To locate an entity on the filesystem, you can either specify the *full path*, which starts with "/":
+```
+/full/path/to/parent/child
+```
+or the *relative path*, which is the path relative to your *current working directory*:
+```
+../parent/child
+```
+.
 
 ## Environment variables
 Variables are defined using the syntax `myvar=value`.  
@@ -22,6 +33,10 @@ Navigate to a new directory:
 ```
 cd [mydirectory]
 ```
+Navigate up one level to the parent directory:
+```
+cd ..
+```
 List files and directories in the current directory:
 ```
 ls
@@ -30,12 +45,16 @@ Show details of files and directories (`-l`), including hidden files (`-a`), and
 ```
 ls -lah
 ```
+Show recursively all files in [directory] and all subdirectories:
+```
+tree [directory]
+```
 Print contents of a file:
 ```
 cat [myfile.txt]
 ```
 ### Modifying files
-Edit a file:[^1]
+Edit a file:[^2]
 ```
 nano [myfile.txt]
 # or
@@ -92,4 +111,5 @@ Search a file for instances of TEXT:
 grep "TEXT" myfile.txt
 ``` 
 ## Footnotes
-[^1]: `nano` and `vim` are two common text editors included with a Linux installation. `nano` has minimal features but a gentle learning curve; `vim` can do everything in very few keystrokes but has a steep learning curve. I prefer `nano` but most programmers prefer `vim`.
+[^1]: Mac OS is based on Linux and uses a closely-related language called zsh. In practice, there are very few differences besides substituting "zsh" anywhere you would use "bash".
+[^2]: `nano` and `vim` are two common text editors included with a Linux installation. `nano` has minimal features but a gentle learning curve; `vim` can do everything in very few keystrokes but has a steep learning curve. I prefer `nano` but most programmers prefer `vim`.
