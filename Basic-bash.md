@@ -1,0 +1,91 @@
+`bash` is the programming language used to interact with a Linux-based operating system. 
+
+## Linux 
+
+## Environment variables
+Variables are defined using the syntax `myvar=value`.  
+Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line
+```export myvar=value```
+to your ~/.bashrc.  
+Some variables are predefined for you and the system to use:  
+`$HOME` aka `~` stores the path to `/home/myusername`.  
+`$PATH` holds all the paths the system will search, in order, to find an executable. For example, when you type `ls` into the command line, the OS will search $PATH for an executable named `ls` and execute it.  
+
+## Useful one-liners
+These are some common commands I use when interacting with a Linux system through the command line. Note that you can usually print the help info for a given command `command`, including a guide to syntax, using `command`, `command -h`, `command --help` or a quick google search.
+### Navigating the filesystem
+Print your current location:
+```
+pwd
+```
+Navigate to a new directory:
+```
+cd [mydirectory]
+```
+List files and directories in the current directory:
+```
+ls
+```
+Show details of files and directories (`-l`), including hidden files (`-a`), and print file sizes in human-readable format (`-h`):
+```
+ls -lah
+```
+Print contents of a file:
+```
+cat [myfile.txt]
+```
+### Modifying files
+Edit a file:[^1]
+```
+nano [myfile.txt]
+# or
+vim [myfile.txt]
+```
+Copy a file or directory:
+```
+cp [source] [destination]
+```
+Move a file or directory:
+```
+mv [source] [destination]
+```
+Create a new directory:
+```
+mkdir [directory]
+```
+Delete a file:
+```
+rm [file.txt]
+```
+Delete a directory and all its contents:
+```
+rm -r [directory]
+```
+### File transfer
+Download a file from an https url:
+```
+wget [url]
+```
+Transfer from `pines` to your local machine:
+```
+rsync -avhPe ssh pines:/full/path/to/remote/source /path/to/local/destination
+```
+Transfer from your local machine to `pines`
+```
+rsync -avhPe ssh /path/to/local/source pines:/full/path/to/remote/destination
+```
+### Where did I put that?
+Print the path to an executable, eg. `python`:
+```
+which python
+```
+Find files ending in .SUFFIX:
+```
+find . -name ".SUFFIX"
+```
+Search a file for instances of TEXT:
+```
+grep "TEXT" myfile.txt
+``` 
+## Footnotes
+[^1]: `nano` and `vim` are two common text editors included with a Linux installation. `nano` has minimal features but a gentle learning curve; `vim` can do everything in very few keystrokes but has a steep learning curve. I prefer `nano` but most programmers prefer `vim`.
