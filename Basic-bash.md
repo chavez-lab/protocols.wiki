@@ -8,7 +8,7 @@ Variables only exist for your current session. If you want the definition to per
 ```
 export lukas_home=/mnt/beegfs/shares/chavez_lab/expanse/
 ```
-to your ~/.bashrc. This will define the variable $lukas_home for every login session.
+to your ~/.bashrc. This will define the variable `$lukas_home` for every login session.
 Some variables are predefined for you and the system to use:  
 - `$HOME` aka `~` stores the path to `/home/myusername`.  
 - `$PATH` holds all the paths the system will search, in order, to find an executable. For example, when you type `ls` into the command line, the OS will search $PATH for an executable named `ls` and execute it.  
