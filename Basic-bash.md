@@ -1,7 +1,5 @@
 `bash` is the programming language used to interact with a Linux-based operating system. 
 
-## Linux 
-
 ## Environment variables
 Variables are defined using the syntax `myvar=value`.  
 Variables only exist for your current session. If you want the definition to persist across all your login sessions in the future, add the line eg.
