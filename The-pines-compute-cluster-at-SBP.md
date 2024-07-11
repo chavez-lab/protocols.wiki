@@ -13,7 +13,7 @@ You must be connected to the SBP VPN to use pines.
 - Log into `pines`.
 
 If successful, your command line prompt will change to look something like:
-```(base) ochapman@pines:~$```
+```ochapman@pines:~$```
 
 ## User interface
 Navigate and interact with `pines` as you would any Linux-based operating system through the command prompt. See [[Bash Basics]] to get started.
