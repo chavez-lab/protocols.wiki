@@ -89,8 +89,8 @@ view completion status of jobs run on the calendar day: `sacct`
 cancel a job: `scancel [job ID]`  
 
 ## Resources
-(pines wiki)[http://rho3/wiki/doku.php?id=pineswiki:slurm_examples]
-(sbatch documentation)[https://slurm.schedmd.com/sbatch.html]
+[pines wiki](http://rho3/wiki/doku.php?id=pineswiki:slurm_examples)  
+[sbatch documentation](https://slurm.schedmd.com/sbatch.html)  
 ## Footnotes
 
 [^1]: On pines, check the status of the compute nodes using the `sinfo` command:
