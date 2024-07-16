@@ -16,7 +16,7 @@ If successful, your command line prompt will change to look something like:
 ```ochapman@pines:~$```
 
 ## User interface
-Navigate and interact with `pines` as you would any Linux-based operating system through the command prompt. See [[Bash Basics]] to get started.
+Navigate and interact with `pines` as you would any Linux-based operating system through the command prompt. See [[Basic Linux]] to get started.
 
 ## Requesting resources
 `pines` uses the [SLURM](https://slurm.schedmd.com/quickstart.html) job scheduling software.  
